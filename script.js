@@ -27,6 +27,7 @@ const messages = [
     "here goes nothing <3"
 ];
 
+
 const letter_to_bee = `
 Dear Nicole, 
 I'm not really the love letter type and I'm a horrible writer, but I wanted this to be special, so just bear with me here. 
