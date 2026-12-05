@@ -31,7 +31,7 @@ const messages = [
 const letter_to_bee = `
 Dear Nicole, 
 I'm not really the love letter type and I'm a horrible writer, but I wanted this to be special, so just bear with me here. 
-Today marks two weeks since our first date, and I already can't imagine myself with anyone else. I feel so comfortable around you, and I'm able to just be myself. I can't say that about a lot of people. I know it's early, but you're everything I've ever wanted and so much more, and I don't want to waste another second without you.
+Today marks two weeks since our first date, and I already can't imagine being with anyone else. I feel so comfortable around you, and I'm able to just be myself. I can't say that about a lot of people. I know it's early, but you're everything I've ever wanted and so much more, and I don't want to waste another second without you.
 So, bee, let's make this official, because I sure as hell know I want to. 
 `;
 
